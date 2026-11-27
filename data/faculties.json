@@ -1,0 +1,13 @@
+{
+  "meta": { "placeholder": true, "note": "SAMPLE DATA. Not official. Replace with real faculties and required subjects." },
+  "items": [
+    { "id": "engineering", "placeholder": true, "subjectIds": ["math", "physics"],
+      "title": { "en": "Engineering", "az": "Mühəndislik", "ka": "ინჟინერია", "ru": "Инженерия", "tr": "Mühendislik" } },
+    { "id": "medicine", "placeholder": true, "subjectIds": ["biology"],
+      "title": { "en": "Medicine", "az": "Tibb", "ka": "მედიცინა", "ru": "Медицина", "tr": "Tıp" } },
+    { "id": "law", "placeholder": true, "subjectIds": ["history"],
+      "title": { "en": "Law", "az": "Hüquq", "ka": "სამართალი", "ru": "Право", "tr": "Hukuk" } },
+    { "id": "economics", "placeholder": true, "subjectIds": ["math", "history"],
+      "title": { "en": "Economics", "az": "İqtisadiyyat", "ka": "ეკონომიკა", "ru": "Экономика", "tr": "Ekonomi" } }
+  ]
+}

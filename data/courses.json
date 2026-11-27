@@ -1,0 +1,9 @@
+{
+  "meta": { "placeholder": true, "note": "SAMPLE DATA. Replace with real subject list." },
+  "items": [
+    { "id": "math", "title": { "en": "Mathematics", "az": "Riyaziyyat", "ka": "მათემატიკა", "ru": "Математика", "tr": "Matematik" } },
+    { "id": "physics", "title": { "en": "Physics", "az": "Fizika", "ka": "ფიზიკა", "ru": "Физика", "tr": "Fizik" } },
+    { "id": "biology", "title": { "en": "Biology", "az": "Biologiya", "ka": "ბიოლოგია", "ru": "Биология", "tr": "Biyoloji" } },
+    { "id": "history", "title": { "en": "History", "az": "Tarix", "ka": "ისტორია", "ru": "История", "tr": "Tarih" } }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "a11y.skip": "Перейти к содержимому",
+  "nav.menu": "Меню",
+  "nav.home": "Главная",
+  "nav.catalog": "Факультеты",
+  "lang.label": "Язык",
+  "home.title": "Готовься к университету бесплатно",
+  "home.lead": "Путеводители по факультетам, учебные материалы и тренажёры для учеников Iormughanlo Public School.",
+  "home.card.catalog.title": "Каталог факультетов",
+  "home.card.catalog.text": "Узнай, какие предметы нужны для каждого факультета.",
+  "home.card.resources.title": "Учебные материалы",
+  "home.card.resources.text": "PDF-файлы и экзаменационные материалы.",
+  "home.card.practice.title": "Пробные тесты",
+  "home.card.practice.text": "Вопросы на время и отслеживание прогресса.",
+  "common.soon": "Скоро",
+  "common.sample": "Пример данных",
+  "catalog.title": "Факультеты",
+  "catalog.lead": "Выбери факультет, чтобы увидеть нужные предметы.",
+  "catalog.subjects": "Необходимые предметы",
+  "catalog.notice": "Данные ниже — примеры, а не официальная информация.",
+  "footer.note": "Бесплатная образовательная платформа для учеников Iormughanlo Public School.",
+  "error.load": "Не удалось загрузить содержимое. Попробуй ещё раз."
+}

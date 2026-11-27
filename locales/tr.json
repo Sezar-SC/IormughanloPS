@@ -1,0 +1,23 @@
+{
+  "a11y.skip": "İçeriğe geç",
+  "nav.menu": "Menü",
+  "nav.home": "Ana sayfa",
+  "nav.catalog": "Fakülteler",
+  "lang.label": "Dil",
+  "home.title": "Üniversiteye ücretsiz hazırlan",
+  "home.lead": "Iormughanlo Public School öğrencileri için fakülte rehberleri, çalışma kaynakları ve alıştırma araçları.",
+  "home.card.catalog.title": "Fakülte kataloğu",
+  "home.card.catalog.text": "Her fakültenin istediği dersleri gör.",
+  "home.card.resources.title": "Çalışma kaynakları",
+  "home.card.resources.text": "PDF'ler ve sınav materyalleri.",
+  "home.card.practice.title": "Deneme sınavları",
+  "home.card.practice.text": "Süreli sorular ve ilerleme takibi.",
+  "common.soon": "Yakında",
+  "common.sample": "Örnek veri",
+  "catalog.title": "Fakülteler",
+  "catalog.lead": "Gerekli dersleri görmek için bir fakülte seç.",
+  "catalog.subjects": "Gerekli dersler",
+  "catalog.notice": "Aşağıdaki veriler örnektir, resmi bilgi değildir.",
+  "footer.note": "Iormughanlo Public School öğrencileri için ücretsiz eğitim platformu.",
+  "error.load": "İçerik yüklenemedi. Lütfen tekrar dene."
+}

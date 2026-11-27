@@ -1,0 +1,23 @@
+{
+  "a11y.skip": "Məzmuna keç",
+  "nav.menu": "Menyu",
+  "nav.home": "Ana səhifə",
+  "nav.catalog": "Fakültələr",
+  "lang.label": "Dil",
+  "home.title": "Universitetə pulsuz hazırlaş",
+  "home.lead": "Iormughanlo Public School şagirdləri üçün fakültə bələdçiləri, təhsil resursları və məşq alətləri.",
+  "home.card.catalog.title": "Fakültə kataloqu",
+  "home.card.catalog.text": "Hər fakültənin tələb etdiyi fənlərə bax.",
+  "home.card.resources.title": "Təhsil resursları",
+  "home.card.resources.text": "PDF-lər və imtahan materialları.",
+  "home.card.practice.title": "Sınaq testləri",
+  "home.card.practice.text": "Vaxt məhdudiyyətli suallar və irəliləyişin izlənməsi.",
+  "common.soon": "Tezliklə",
+  "common.sample": "Nümunə məlumat",
+  "catalog.title": "Fakültələr",
+  "catalog.lead": "Tələb olunan fənləri görmək üçün fakültə seç.",
+  "catalog.subjects": "Tələb olunan fənlər",
+  "catalog.notice": "Aşağıdakı məlumatlar nümunədir və rəsmi məlumat deyil.",
+  "footer.note": "Iormughanlo Public School şagirdləri üçün pulsuz təhsil platforması.",
+  "error.load": "Məzmun yüklənmədi. Zəhmət olmasa yenidən cəhd et."
+}

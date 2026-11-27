@@ -1,0 +1,23 @@
+{
+  "a11y.skip": "Skip to content",
+  "nav.menu": "Menu",
+  "nav.home": "Home",
+  "nav.catalog": "Faculties",
+  "lang.label": "Language",
+  "home.title": "Prepare for university, for free",
+  "home.lead": "Faculty guides, study resources and practice tools for Iormughanlo Public School students.",
+  "home.card.catalog.title": "Faculty catalog",
+  "home.card.catalog.text": "See which subjects each faculty requires.",
+  "home.card.resources.title": "Study resources",
+  "home.card.resources.text": "PDFs and exam materials.",
+  "home.card.practice.title": "Practice tests",
+  "home.card.practice.text": "Timed questions and progress tracking.",
+  "common.soon": "Coming soon",
+  "common.sample": "Sample data",
+  "catalog.title": "Faculties",
+  "catalog.lead": "Choose a faculty to see the subjects it requires.",
+  "catalog.subjects": "Required subjects",
+  "catalog.notice": "The data below is sample data and is not official information.",
+  "footer.note": "A free educational platform for Iormughanlo Public School students.",
+  "error.load": "Content could not be loaded. Please try again."
+}
